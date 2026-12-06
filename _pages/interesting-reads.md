@@ -4,6 +4,8 @@ title: interesting reads
 permalink: /interesting-reads/
 ---
 
+- Dec 2026: [Why Massachusetts Spent $1 Billion to Build a Nearly Empty Train (The Atlantic)](/interesting-reads/Why_Massachusetts_Spent_1_Billion_to_Build_a_Nearly_Empty_Train.pdf)
+  <br>Marc J. Dunkelman argues that South Coast Rail, a $1 billion line from New Bedford to Boston, carries few riders because it takes far longer than driving. Massachusetts picked the one route with no organized opposition, and he sees that as a symptom of progressives' unwillingness to let government make some citizens unhappy.
 - Oct 2026: [Computer Chips Are the Most Magnificent Things Humanity Has Ever Made (The New Yorker)](/interesting-reads/Computer_Chips_Are_the_Most_Magnificent_Things_Humanity_Has_Ever_Made.pdf)
   <br>Gideon Lewis-Kraus argues that the semiconductor supply chain, not the moon landing, is modern civilization's great collective monument. A long look at how chips are made, how manufacturing left the United States, and why they now sit at the centre of geopolitical rivalry.
 - Oct 2026: [The Danger of Getting Too Close to a Source (The New Yorker)](/interesting-reads/The_Danger_of_Getting_Too_Close_to_a_Source.pdf)
