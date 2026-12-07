@@ -22,3 +22,5 @@ permalink: /interesting-reads/
   <br>Bill Buford, a newcomer to Lyon, apprentices at a neighborhood boulangerie. He finds that learning to bake bread reveals a whole way of life.
 - Jul 2014: [Of Microchips and Men: A Conversation About Intel (The New Yorker)](/interesting-reads/Of_Microchips_and_Men_A_Conversation_About_Intel.pdf)
   <br>A 2014 interview with Michael S. Malone, author of "The Intel Trinity," on Intel's origins under Robert Noyce and Gordon Moore, and how the integrated circuit and the microprocessor shaped science, finance and culture.
+- May 1990: [Some Thoughts on the Real World by One Who Glimpsed It and Fled (Kenyon College)](https://www.kenyon.edu/files/resources/1990-commencement-address.pdf)
+  <br>Bill Watterson's commencement address to Kenyon's class of 1990. He starts from a recurring dream of being lost on campus and goes on to the value of unassigned work, why he refused to merchandise Calvin and Hobbes, and how success differs from happiness.
