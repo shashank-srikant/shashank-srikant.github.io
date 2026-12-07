@@ -20,7 +20,7 @@ permalink: /interesting-reads/
   <br>Ted Chiang likens large language models to lossy compression: they return paraphrases of the web rather than exact quotes. He argues this shapes what we should expect from them, and whether we'd prefer them to search.
 - Apr 2020: [Baking Bread in Lyon (The New Yorker)](/interesting-reads/Baking_Bread_in_Lyon.pdf)
   <br>Bill Buford, a newcomer to Lyon, apprentices at a neighborhood boulangerie. He finds that learning to bake bread reveals a whole way of life.
+- Jan 2017: [Some Thoughts on the Real World by One Who Glimpsed It and Fled (Kenyon College)](/interesting-reads/Some_Thoughts_on_the_Real_World_by_One_Who_Glimpsed_It_and_Fled.pdf)
+  <br>Bill Watterson's commencement address to Kenyon's class of 1990. He starts from a recurring dream of being lost on campus and goes on to the value of unassigned work, why he refused to merchandise Calvin and Hobbes, and how success differs from happiness.
 - Jul 2014: [Of Microchips and Men: A Conversation About Intel (The New Yorker)](/interesting-reads/Of_Microchips_and_Men_A_Conversation_About_Intel.pdf)
   <br>A 2014 interview with Michael S. Malone, author of "The Intel Trinity," on Intel's origins under Robert Noyce and Gordon Moore, and how the integrated circuit and the microprocessor shaped science, finance and culture.
-- May 1990: [Some Thoughts on the Real World by One Who Glimpsed It and Fled (Kenyon College)](/interesting-reads/Some_Thoughts_on_the_Real_World_by_One_Who_Glimpsed_It_and_Fled.pdf)
-  <br>Bill Watterson's commencement address to Kenyon's class of 1990. He starts from a recurring dream of being lost on campus and goes on to the value of unassigned work, why he refused to merchandise Calvin and Hobbes, and how success differs from happiness.
