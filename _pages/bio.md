@@ -9,7 +9,7 @@ nav: false
   <img src="/assets/img/prof_pic_headshot.png" alt="Shashank Srikant" style="width: 180px; border-radius: 6px; flex-shrink: 0;">
   <div class="bio-text">
 
-<p>Shashank consults with organizations to design and deploy software products that leverage AI, large-scale data systems, and program analysis. With over a decade of experience leading both engineering and business teams, he specializes in translating ambiguous problem spaces into clear product and technical strategies, and integrating AI capabilities into enterprise-grade software platforms. He has worked with Global 500 organizations including Amazon, Microsoft, JD.com, and Tencent to embed AI-driven products and workflows at scale.</p>
+<p>Shashank runs Manana Labs, a boutique AI consulting group for teams that build. He helps CxOs plan their AI strategy and takes product teams' prototypes to production: agents, chatbots, data pipelines, on-prem inference, reinforcement learning, forecasting and formal methods. With over a decade of experience leading both engineering and business teams, he specializes in translating ambiguous problem spaces into clear product and technical strategies. He has worked with Global 500 organizations including Amazon, Microsoft, JD.com, and Tencent to embed AI-driven products and workflows at scale.</p>
 
 <p>Shashank has a Ph.D. in computer science from the department of electrical engineering and computer science at MIT. His PhD focused on topics at the intersection of machine learning, program analysis, and cognitive neuroscience. Prior to graduate school, he led a research group at a startup developing AI-driven tools for assessing a wide range of human skills.</p> 
 

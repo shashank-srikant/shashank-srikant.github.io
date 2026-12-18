@@ -22,7 +22,7 @@ social: false # includes social icons at the bottom of the page
 ---
 
 <p>
-ವಂದನೆಗಳು! I run <a href="https://mananalabs.ai/">Manana Labs</a>, a boutique AI consulting group for teams that build. We help CxOs plan their AI strategy, and we work with product teams as an extension of their own, taking prototypes to production: agents, chatbots, data pipelines, on-prem inference, reinforcement learning, forecasting and formal methods.
+ವಂದನೆಗಳು! I run <a href="https://mananalabs.ai/">Manana Labs</a>, a boutique AI consulting group for teams that build. We help CxOs plan their AI strategy, and we take product teams' prototypes to production: agents, chatbots, data pipelines, on-prem inference, reinforcement learning, forecasting and formal methods.
 </p>
 
 <p>
